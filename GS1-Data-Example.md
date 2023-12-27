@@ -4,14 +4,14 @@ Application Identifiers are generally used in scenarios where two or more data e
 
 The following AIs are used to identify each data element:
 
-01 - GTIN (GTIN-14)
-10 - LOT (batch number)
-17 - EXPIRY (yymmdd)
+01 - GTIN (GTIN-14)  
+10 - LOT (batch number)  
+17 - EXPIRY (yymmdd)  
 21 - SERIAL
 
 We can see this more clearly by breaking down the string into the four AI/Value elements:
 
-01 05060917510011    10 628S93R    ␝    17 241000    21 8898847482518646
+01 05060917510011`    `10 628S93R`    `␝`    `17 241000`    `21 8898847482518646
 
 ␝ represents the Group Separator character "ASCII 29" which is used as a delimiter between AI/Value pairs. The ␝ character is used just once in the data representation to separate the batch number from the expiry date. This is because of the following rules:
 
